@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proformy - Dashboard Stagiaire</title>
+    <meta name="description" content="Dashboard de suivi pour la formation Développeur Web.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div>
+                <h1 class="title">Ma Progression</h1>
+                <p class="subtitle">Formation Développeur Web Pour Stagiaires</p>
+            </div>
+            <!-- L'image logo.png doit se trouver dans le même dossier -->
+            <div class="logo-container">
+                <img src="logo.png" alt="Proformy Logo" class="logo" id="logo-img" onerror="this.src='https://via.placeholder.com/200x80/0f172a/3b82f6?text=Proformy'">
+            </div>
+        </header>
+
+        <section class="progress-container">
+            <div class="progress-header">
+                <h2>Progression Globale</h2>
+                <span id="progress-text" class="progress-text">0%</span>
+            </div>
+            <div class="progress-bar-bg">
+                <div id="progress-bar-fill" class="progress-bar-fill"></div>
+            </div>
+        </section>
+
+        <main>
+            <div class="checklist-header">
+                <h2>Plan d'apprentissage</h2>
+                <p>Cochez les tâches au fur et à mesure pour valider vos compétences.</p>
+            </div>
+            <div class="checklist" id="checklist">
+                <!-- Les tâches seront générées ici par JavaScript -->
+            </div>
+        </main>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
